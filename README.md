@@ -8,6 +8,11 @@ Players pay each other with `/pay`, check their money with `/balance` and see th
 The payer and the receiver both see the payment in chat and on the action bar and hear a sound. Several servers can
 share the same balances through MySQL and Redis.
 
+## Download
+
+- [Modrinth](https://modrinth.com/plugin/cash-flow)
+- [SpigotMC](https://www.spigotmc.org/resources/cash-flow.140334/)
+
 ## Features
 
 - Works as the Vault economy, so shops, jobs, auction houses and every other Vault plugin use it
